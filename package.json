@@ -1,0 +1,14 @@
+{
+  "name": "local-agent-office",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local browser dashboard for organizing explicitly submitted CLI assistant tasks",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

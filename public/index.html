@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Local Agent Office</title><link rel="stylesheet" href="/style.css"></head>
+<body><main><header><p class="eyebrow">LOCAL WORKSPACE / COMMAND CENTER</p><h1>Agent Office</h1><p id="mode" role="status">Connecting to local server…</p></header>
+<section class="stats" aria-label="Task statistics"><div><strong id="active">—</strong><span>Active</span></div><div><strong id="completed">—</strong><span>Completed</span></div><div><strong id="failed">—</strong><span>Failed</span></div></section>
+<section><h2>Choose your specialist</h2><div id="team" class="team"></div></section>
+<section class="panel"><h2>New task</h2><p id="selected">Choose a specialist</p><label for="prompt">Task instructions</label><textarea id="prompt" maxlength="4000" rows="5" placeholder="Review the error handling in a small project."></textarea><button type="button" id="submit" disabled>Submit task</button><p id="message" aria-live="polite"></p></section>
+<section class="panel"><h2>Task queue and results</h2><div id="tasks" aria-live="polite">No tasks yet.</div></section>
+<footer>Local-only interface. Task text and results stay in server memory; clearing or restarting the process loses them. Codex mode can consume your account's allowance.</footer></main><script src="/app.js" defer></script></body></html>
